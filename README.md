@@ -1,52 +1,40 @@
-# ⚖️ Law Interview Questions Bangladesh | আইন ইন্টারভিউ প্রশ্ন
+# Law Interview Questions Bangladesh — আইন ইন্টারভিউ প্রশ্ন
 
-![Easy CV BD](https://img.shields.io/badge/Easy%20CV%20BD-Interview%20Questions-green) ![Bangla + English](https://img.shields.io/badge/Language-Bangla%20%2B%20English-blue) ![README Only](https://img.shields.io/badge/Repo-README%20Only-orange) ![No Source Code](https://img.shields.io/badge/Source%20Code-None-red)
+লিগ্যাল অফিসার পদের ভাইভায় **বৈধ চুক্তির উপাদান, লিগ্যাল নোটিশ, কোম্পানি compliance** আর **case law গবেষণা** থেকে প্রশ্ন আসেই। এই পেজে **legal officer viva questions**-এর নমুনা ও প্রস্তুতির দিকনির্দেশনা দেওয়া হলো।
 
-**Law Interview Questions Bangladesh** by **Easy CV BD** helps legal officer and law job seekers prepare for viva with sample questions and practical tips in Bangla and English.
+👉 **[লাইভ law প্রশ্ন অনুশীলন করুন](https://easycvbd.com/interview-question-generator/law-legal-interview-questions.php)** · [সব interview category](https://easycvbd.com/interview-question-generator/)
 
-**আইন ইন্টারভিউ প্রশ্ন** — **Easy CV BD**-এর এই গাইড লিগ্যাল অফিসার ও আইন চাকরিপ্রার্থীদের ভাইভার জন্য নমুনা প্রশ্ন ও ব্যবহারিক টিপস বাংলা ও ইংরেজিতে দেয়।
+## নমুনা প্রশ্ন (Sample Questions)
 
-> 📌 **Public demo / SEO guide only.** This repository contains a README only — no main code, no source code, and no copied site code. Sample questions only, not a full question dump.
-> 📌 **শুধু পাবলিক ডেমো / SEO গাইড।** এই রিপোতে শুধু README আছে — কোনো মূল কোড, সোর্স কোড বা সাইটের কপি করা কোড নেই। শুধু নমুনা প্রশ্ন, পুরো প্রশ্নের ডাম্প নয়।
+1. What are the key parts of a valid contract?
+2. How do you draft a legal notice?
+3. What do you know about company compliance?
+4. How do you research case law?
+5. How do you keep client information confidential?
 
-## 🔗 Links / লিংক
+## যেসব বিষয়ে প্রস্তুতি নেবেন
 
-| Page | Link |
-|---|---|
-| ⚖️ Live Law Interview Questions | https://easycvbd.com/interview-question-generator/law-legal-interview-questions.php |
-| 🎤 All Interview Categories | https://easycvbd.com/interview-question-generator/ |
-| 🏠 Easy CV BD Main Site | https://easycvbd.com/ |
+- **চুক্তি আইন** — প্রস্তাব, গ্রহণ, প্রতিদান ও বৈধ চুক্তির শর্ত
+- **শ্রম ও কোম্পানি আইন** — compliance, নিবন্ধন ও বার্ষিক দাখিল
+- **খসড়া তৈরি** — লিগ্যাল নোটিশ, চুক্তিপত্র ও মতামত লেখা
+- **গবেষণা** — আইনের ধারা ও নজির খুঁজে প্রয়োগ করা
 
-## 📝 Sample Questions / নমুনা প্রশ্ন
+## উত্তর দেওয়ার টিপস
 
-| # | English | বাংলা |
-|---|---|---|
-| 1 | What are the key parts of a valid contract? | বৈধ চুক্তির মূল অংশ কী কী? |
-| 2 | How do you draft a legal notice? | লিগ্যাল নোটিশ কীভাবে খসড়া করেন? |
-| 3 | What do you know about company compliance? | কোম্পানি কমপ্লায়ান্স সম্পর্কে কী জানেন? |
-| 4 | How do you research case law? | মামলার আইন কীভাবে গবেষণা করেন? |
-| 5 | How do you keep client information confidential? | ক্লায়েন্টের তথ্য কীভাবে গোপন রাখেন? |
+- চুক্তি, শ্রম ও কোম্পানি আইনের মৌলিক বিষয় রিভিশন দিন
+- এনরোলমেন্ট ও শিক্ষাগত সার্টিফিকেট সঙ্গে নিন
+- স্পষ্ট আইনি যুক্তিসহ উত্তর দিন
 
-## 💡 Interview Tips / ইন্টারভিউ টিপস
+লাইভ পেজে Fresher ও Experienced — দুই স্তরের প্রশ্ন আলাদা করে অনুশীলন করা যায়, সঙ্গে আছে MCQ mock test।
 
-| English | বাংলা |
-|---|---|
-| Revise contract, labour, and company law basics. | চুক্তি, শ্রম ও কোম্পানি আইনের মৌলিক রিভিশন দিন। |
-| Carry enrollment and academic certificates. | এনরোলমেন্ট ও শিক্ষাগত সার্টিফিকেট নিন। |
-| Answer with clear legal reasoning. | স্পষ্ট আইনি যুক্তিসহ উত্তর দিন। |
+## সাধারণ প্রশ্ন
 
-## 🖼️ Screenshot / স্ক্রিনশট
+**আরও প্রশ্ন কোথায় পাব?**
+উপরের লাইভ law category পেজে পুরো প্রশ্নের সেট আছে।
 
-Screenshot placeholder — visit the live page above to see the tool. / স্ক্রিনশট প্লেসহোল্ডার — টুলটি দেখতে উপরের লাইভ পেজে যান।
+**Interview-এর আগে CV ঠিক করব কীভাবে?**
+[CV Maker](https://easycvbd.com/resume) দিয়ে সাজিয়ে PDF download করুন।
 
-## 🔑 Keywords / কিওয়ার্ড
+---
 
-law interview questions bangladesh, legal officer viva bd, law job interview, আইন ইন্টারভিউ প্রশ্ন, লিগ্যাল অফিসার ভাইভা, Easy CV BD
-
-## ❓ FAQ / সাধারণ প্রশ্ন
-
-| Question | Answer |
-|---|---|
-| Is this free? / এটি কি ফ্রি? | Yes, practice on the live Easy CV BD page. / হ্যাঁ, লাইভ Easy CV BD পেজে অনুশীলন করুন। |
-| Does this repo contain code? / এই রিপোতে কি কোড আছে? | No, README only. / না, শুধু README। |
-| Are these all questions? / এগুলোই কি সব প্রশ্ন? | No, sample questions only; see the live page for more. / না, শুধু নমুনা প্রশ্ন; আরও পেতে লাইভ পেজ দেখুন। |
+*Easy CV BD — law interview questions, viva tips ও career tools: [easycvbd.com](https://easycvbd.com/)*
